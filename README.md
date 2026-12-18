@@ -5,11 +5,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sanyagithu&label=Profile%20views&color=0e75b6&style=flat" alt="sanyagithu" /> </p>
 
-- 🔭 I’m currently working on **Django**
+- 🔭 I’m currently working on **Python/FastAPI**
 
-- 🌱 I’m currently learning **MySQL**
+- 🌱 I’m currently learning **DSA**
 
-- 💬 Ask me about **Python, HTML, CSS**
+- 💬 Ask me about **Python, React, MySQL**
 
 - 📫 How to reach me **sanyajaiswal187@gmail.com**
 
